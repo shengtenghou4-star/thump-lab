@@ -4,7 +4,7 @@ Compare melon tap recordings and log measured Brix after cutting. No sweetness p
 
 把同一批瓜的敲击声和切开后的实测糖度放在同一张表里。
 
-**[Open in browser · 在线体验](https://huggingface.co/spaces/shengtenghou4/thump-lab)** · [Offline ZIP · 离线包](https://github.com/shengtenghou4-star/thump-lab/releases/download/v1.0.0-rc.1/thump-lab-v1.0.0-rc.1.zip) · [Report an issue](https://github.com/shengtenghou4-star/thump-lab/issues)
+**[Open in browser · 在线体验](https://shengtenghou4-star.github.io/thump-lab/)** · [Offline ZIP · 离线包](https://github.com/shengtenghou4-star/thump-lab/releases/download/v1.0.0-rc.1/thump-lab-v1.0.0-rc.1.zip) · [Report an issue](https://github.com/shengtenghou4-star/thump-lab/issues)
 
 Compare one tap per recording. Add weight and measured Brix now or later. Save CSV before closing the tab. No raw audio in the export and no sweetness prediction.
 
